@@ -40,7 +40,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Step 2: Load the image using imread() from cv2 module
-image = cv2.imread('chess.jpeg')  # Replace 'image.jpg' with your image path
+image = cv2.imread(r"E:\College\THIRD YEAR\5TH SEM\DIPT\chandru.jpg")  # Replace 'image.jpg' with your image path
+
 
 # Step 3: Convert the image to grayscale
 gray_image = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
@@ -84,22 +85,24 @@ plt.axis('off')
 ## Output
 ### Original image
 
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/e26ca492-6541-4a28-91fe-18963789d373" />
+<img width="268" height="410" alt="download" src="https://github.com/user-attachments/assets/47a403a7-139c-4486-8eb8-115f6e01c71a" />
+
 
 
 ### Greyscale image
 
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/a2cd20cd-0bfc-4778-af2c-1d20da55763e" />
+<img width="268" height="410" alt="download" src="https://github.com/user-attachments/assets/e11a43b6-f1fc-4dfa-9f6a-85e075412d4d" />
 
 
 ### Canny edge detector
 
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/a072c85e-a4d7-48ca-a536-77d0538cdeb3" />
+<img width="268" height="410" alt="download" src="https://github.com/user-attachments/assets/c4cf7b86-1a22-4b68-98ab-255769fdcd08" />
 
 
 ### Hough Transform
 
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/fd1f450d-dcbc-4f3a-94f2-789f1acac4ec" />
+<img width="268" height="410" alt="download" src="https://github.com/user-attachments/assets/10af1875-9e97-4a73-b7f3-e4713978a54c" />
+
 
 
 ## Result
